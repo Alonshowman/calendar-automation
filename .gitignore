@@ -1,4 +1,4 @@
-node_modules
-.vscode/*
-!.vscode/extensions.json
-.DS_Store
+node_modules/
+dist/
+.vscode/
+*.log
